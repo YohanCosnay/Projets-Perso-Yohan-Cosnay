@@ -1,4 +1,4 @@
-Codes réalisés pour le jeu Pokémon TCGP. Une partie "Code" pour un fonctionnement brut sur terminal., et une version "Application" avec interface graphique réalisée avec Kivy.
+Codes réalisés pour le jeu Pokémon TCGP, ayant pour but d'aider l'utilisateur en donnant le meilleur choix pour l'ouverture d'un booster. Une partie "Code" pour un fonctionnement brut sur terminal., et une version "Application" avec interface graphique réalisée avec Kivy.
 1. Dossier Application
 
 	Contenu :
