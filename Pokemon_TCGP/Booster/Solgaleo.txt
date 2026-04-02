@@ -1,0 +1,140 @@
+Extension Gardiens Astraux :
+Arakdo 003/155
+Maskadra 004/155
+Carabing 006/155
+Brocélôme 007/155
+Desséliande 008/155
+Brindibou 009/155
+Mimantis 014/155
+Floramantis 015/155
+Croquine 018/155
+Candine 019/155
+Sucreine 020/155
+Sovkipou 021/155
+Sarmuraï 022/155
+Sinistrail EX 023/155
+Tokotoro 024/155
+Caninos 025/155
+Arcanin 026/155
+Braisillon 028/155
+Flambusard 029/155
+Flamiaou 030/155
+Matoufeu 032/155
+Félinferno EX 033/155
+Tritox 035/155
+Malamandre 036/155
+Sabelette d’Alola 038/155
+Sablaireau d’Alola 039/155
+Kokiyas 042/155
+Crustabri 043/155
+Lokhlass 044/155
+Otaquin 046/155
+Crabominable EX 049/155
+Araqua 052/155
+Tarenbulle 051/155
+Denticrisse 051/155
+Pikachu 057/155
+Raichu d’Alola EX 058/155
+Racaillou d’Alola 059/155
+Gravalanch d’Alola 060/155
+Grolem d’Alola 061/155
+Galvaran 062/155
+Iguolta 063/155
+Plumeline 066/155
+Tokorico 068/155
+M. Mime 069/155
+Ténéfix 070/155
+Spoink 071/155
+Groret 072/155
+Polichombr 074/155
+Branette 075/155
+Plumeline 076/155
+Bombydou 078/155
+Rubombelle 079/155
+Guérilande 080/155
+Bacabouh 081/155
+Trépassable 082/155
+Cosmog 085/155
+Cosmovum 086/155
+Makuhita 090/155
+Hariyama 091/155
+Solaroc 092/155
+Rototaupe 093/155
+Crabagarre 097/155
+Rocabot 099/155
+Lougaroc 100/155
+Tiboudet 102/155
+Bourrinos 103/155
+Miaouss d’Alola 108/155
+Persian d’Alola 109/155
+Miamiasme 113/155
+Miasmax 114/155
+Taupiqueur d’Alola 117/155
+Triopikeur d’Alola 118/155
+Minotaupe 119/155
+Lançargot 120/155
+Trousselin 121/155
+Solgaleo EX 122/155
+Magearma 123/155
+Draïeul 124/155
+Tauros 128/155
+Skitty 129/155
+Delcatty 130/155
+Passerouge 131/155
+Brutalibré 132/155
+Picassaut 133/155
+Piclairon 134/155
+Bazoucan 135/155
+Manglouton 136/155
+Argouste 137/155
+Dodoala 141/155
+Malasada Maxi 142/155
+Super Bonbon 144/155
+Motisma-Dex 145/155
+Cape Sylvestre 147/155
+Néphie 152/155
+Chrys 153/155
+Barbara 154/155
+Lilie 155/155
+Sucreine 158/155
+Tokotoro 159/155
+Plumeline 165/155
+Tokorico 166/155
+Bombydou 167/155
+Guérilande 168/155
+Bacabouh 169/155
+Rocabot 172/155
+Bourrinos 173/155
+Magearna 175/155
+Draïeul 176/155
+Dodoala 179/155
+Sinistrail EX 181/155
+Félinferno EX 182/155
+Crabominable EX 183/155
+Raichu d’Alola EX 185/155
+Solgaleo EX 189/155
+Néphie 194/155
+Chrys 195/155
+Barbara 196/155
+Lillie 197/155
+Félinferno EX 200/155
+Crabominable EX 201/155
+Raichu d’Alola EX 203/155
+Solgaleo EX 207/155
+Lillie 209/155
+Bulbizarre 210/155
+Herbizarre 211/155
+Florizarre 212/155
+Stari 218/155
+Staross 219/155
+Machoc 223/155
+Machopeur 224/155
+Mackogneur 225/155
+Rondoudou 228/155
+Grodoudou 229/155
+Florizarre EX 230/155
+Staross EX 233/155
+Mackogneur EX 235/155
+Grodoudou EX 237/155
+Lunala EX 238/155
+Solgaleo EX 239/155 

@@ -1,0 +1,127 @@
+Extension Choc Spatio-Temporel :
+Mysterbe 001/155
+Ortide 002/155
+Joliflor 003/155
+Saquedeneu 004/155
+Bouldeneu 005/155
+Yanma 006/155
+Yanmega EX 007/155
+Rosélia 008/155
+Roserade 009/155
+Cheniti 015/155
+Cheniselle 016/155
+Apitrini 017/155
+Apireine 018/155
+Phyllali 020/155
+Motisma Tonte 021/155
+Shaymin 022/155
+Limagma 025/155
+Volcaropod 026/155
+Motisma Chaleur 030/155
+Marcacrin 031/155
+Cochignon 032/155
+Mammochon 033/155
+Mustébouée 038/155
+Mustéflott 039/155
+Écayon 042/155
+Luminéon 043/155
+Blizzi 044/155
+Blizzaroi 045/155
+Motisma Lavage 047/155
+Motisma Froid 048/155
+Magnéti 051/155
+Magnéton 052/155
+Magnézone 053/155
+Voltorbe 054/155
+Électrode 055/155
+Élektek 056/155
+Élekable 057/155
+Lixy 058/155
+Luxio 059/155
+Luxray 060/155
+Pachirisu EX 061/155
+Togepi 063/155
+Togetic 064/155
+Togekiss 065/155
+Tarsal 068/155
+Kirlia 069/155
+Skelénox 070/155
+Téraclope 071/155
+Noctunoir 072/155
+Baudrive 073/155
+Grodrive 074/155
+Créhelf 075/155
+Créfollet 076/155
+Créfadet 077/155
+Scorplane 083/155
+Scorvol 084/155
+Kapoera 085/155
+Tarinor 086/155
+Regirock 087/155
+Kranidos 088/155
+Charkos 089/155
+Cheniselle 090/155
+Riolu 091/155
+Lucario 092/155
+Gallame EX 095/155
+Cornèbre 096/155
+Corboss 097/155
+Medhyèna 100/155
+Grahyèna 101/155
+Moufouette 102/155
+Moufflair 103/155
+Rapion 105/155
+Drascore 106/155
+Cradopaud 107/155
+Coatox 108/155
+Darkrai 109/155
+Drakrai EX 110/155
+Airmure 111/155
+Registeel 112/155
+Archéomire 116/155
+Archéodong 117/155
+Tarinorme 118/155
+Dialga EX 119/155
+Heatran 120/155
+Évoli 126/155
+Capumain 130/155
+Capidextre 131/155
+Keunotor 135/155
+Castorno 136/155
+Laporeille 137/155
+Lockpin 138/155
+Motisma Hélice 142/155
+Regigigas 143/155
+Fossile Crâne 144/155
+Communication Pokémon 146/155
+Cape Géante 147/155
+Sbire de la Team Galaxie 151/155
+Tanguy 153/155
+Aurore 154/155
+Bouldeneu 156/155
+Apitrini 157/155
+Shaymin 159/155
+Mammochon 160/155
+Lixy 163/155
+Baudrive 165/155
+Créfollet 166/155
+Lucario 170/155
+Cradopaud 173/155
+Heatran 174/155
+Keunotor 177/155
+Regigigas 179/155
+Yanmega  EX 180/155
+Pachirisu  EX 183/155
+Gallame  EX 185/155
+Darkrai  EX 187/155
+Dialga  EX 188/155
+Sbire de la Team Galaxie 191/155
+Tanguy 193/155
+Aurore 194/155
+Yanmega  EX 196/155
+Pachirisu  EX 198/155
+Gallame  EX 200/155
+Darkrai  EX 202/155
+Dialga  EX 205/155
+Palkia  EX 206/155
+Dialga  EX 207/155

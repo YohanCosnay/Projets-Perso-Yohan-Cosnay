@@ -1,0 +1,142 @@
+Extension Gardiens Astraux :
+Noeunoeuf 001/155
+Noadkoko d’Alola 002/155
+Arakdo 003/155
+Maskadra 004/155
+Maracachi 005/155
+Carabing 006/155
+Brindibou 010/155
+Efflèche 011/155
+Archéduc EX 012/155
+Larvibule 013/155
+Mimantis 014/155
+Floramantis 015/155
+Spododo 016/155
+Lampignon 017/155
+Caninos 025/155
+Arcanin 026/155
+Ossatueur d’Alola 027/155
+Flamiaou 031/155
+Plumeline 034/155
+Tritox 035/155
+Malamandre 036/155
+Boumata 037/155
+Sabelette d’Alola 038/155
+Sablaireau d’Alola 039/155
+Goupix d’Alola 040/155
+Feunard d’Alola 041/155
+Lokhlass 044/155
+Otaquin 045/155
+Otarlette 047/155
+Orataria 048/155
+Froussardine 050/155
+Froussardine EX 051/155
+Concombaffe 051/155
+Denticrisse 051/155
+Tokopisco 051/155
+Galvaran 062/155
+Iguolta 063/155
+Chrysapile 064/155
+Lucanon 065/155
+Togedemaru 067/155
+Ténéfix 070/155
+Spoink 071/155
+Groret 072/155
+Séléroc 073/155
+Polichombr 074/155
+Branette 075/155
+Plumeline 077/155
+Mimiqui 083/155
+Tokopiyon 084/155
+Cosmog 085/155
+Cosmovum 086/155
+Lunala EX 087/155
+Necrozma 088/155
+Osselait 089/155
+Makuhita 090/155
+Hariyama 091/155
+Rototaupe 093/155
+Charpenti 094/155
+Ouvrifier 095/155
+Bétochef 096/155
+Rocabot 098/155
+Lougaroc 101/155
+Quartermac EX 104/155
+Météno 105/155
+Rattata d’Alola 106/155
+Rattatac d’Alola 107/155
+Tadmorv d’Alola 110/155
+Grotadmorv d’Alola EX 111/155
+Absol 112/
+Miamiasme 113/155
+Miasmax 114/155
+Vorastérie 115/155
+Prédastérie 116/155
+Taupiqueur d’Alola 117/155
+Triopikeur d’Alola 118/155
+Minotaupe 119/155
+Lançargot 120/155
+Bébécaille 125/155
+Écaïd 126/155
+Ékaïser 127/155
+Tauros 128/155
+Skitty 129/155
+Delcatty 130/155
+Picassaut 133/155
+Piclairon 134/155
+Bazoucan 135/155
+Nounourson 138/155
+Chelours 139/155
+Gouroutan 140/155
+Malasada Maxi 142/155
+Filet de Pêche 143/155
+Super Bonbon 144/155
+Pic Venin 146/155
+Margie 148/155
+Althéo 149/155
+Kiawe 150/155
+Guzma 151/155
+Noadkoko d’Alola 156/155
+Spododo 157/155
+Ossatueur d’Alola 160/155
+Boumata 161/155
+Goupix d’Alola 162/155
+Concombaffe 163/155
+Tokopisco 164/155
+Tokopiyon 170/155
+Cosmog 171/155
+Météno 174/155
+Picassaut 177/155
+Chelours 178/155
+Archéduc EX 180/155
+Froussardine EX 184/155
+Lunala EX 186/155
+Quartermac EX 187/155
+Grotadmorv d’Alola EX 188/155
+Margie 190/155
+Athéo 191/155
+Kiawe 192/155
+Guzma 193/155
+Archéduc EX 198/155
+Sinistrail EX 199/155
+Froussardine EX 202/155
+Lunala EX 204/155
+Quartermac EX 205/155
+Grotadmorv d’Alola EX 206/155
+Guzma 208/155
+Noeunoeuf 213/155
+Noadkoko 214/155
+Carapuce 215/155
+Carabaffe 216/155
+Tortank 217/155
+Fantominus 220/155
+Spectrum 221/155
+Ectoplasma 222/155
+Osselait 226/155
+Osssatueur 227/155
+Noadkoko EX 231/155
+Tortank EX 232/155
+Ectoplasma EX 234/155
+Osssatueur EX 236/155
+Lunala EX 238/155
+Solgaleo EX 239/155

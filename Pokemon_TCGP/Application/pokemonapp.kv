@@ -1,0 +1,101 @@
+# ----------- ÉCRAN DE SÉLECTION D’EXTENSION ----------- #
+<ExtensionScreen>:
+    BoxLayout:
+        orientation: 'vertical'  # Organise les enfants verticalement
+        padding: 20              # Espace autour du contenu
+        spacing: 10              # Espace entre les éléments enfants
+
+        Label:
+            text: "Choisissez une extension :"  # Titre affiché en haut
+            font_size: '24sp'                   # Taille de police
+            size_hint_y: None
+            height: 50                          # Hauteur fixe du label
+
+        GridLayout:
+            cols: 2                  # 2 colonnes pour les boutons
+            spacing: 10              # Espace entre les boutons
+            size_hint_y: None
+            height: self.minimum_height  # S'ajuste en hauteur selon le contenu
+
+            # Chaque bouton correspond à une extension et déclenche la méthode
+            Button:
+                text: "Puissance Génétique"
+                on_press:
+                    root.on_extension_selected(self)  # Appelle la méthode du screen
+
+            Button:
+                text: "L'île Fabuleuse"
+                on_press:
+                    root.on_extension_selected(self)
+
+            Button:
+                text: "Choc Spatio-Temporel"
+                on_press:
+                    root.on_extension_selected(self)
+
+            Button:
+                text: "Lumière Triomphale"
+                on_press:
+                    root.on_extension_selected(self)
+
+            Button:
+                text: "Réjouissances Rayonnantes"
+                on_press:
+                    root.on_extension_selected(self)
+
+            Button:
+                text: "Gardiens Astraux"
+                on_press:
+                    root.on_extension_selected(self)
+
+
+# ----------- ÉCRAN DE SÉLECTION DES CARTES ----------- #
+<CartesSelectionScreen>:
+    BoxLayout:
+        orientation: 'vertical'
+
+        Label:
+            text: "Sélectionnez les cartes manquantes :"
+            size_hint_y: None
+            height: 40
+
+        ScrollView:
+            do_scroll_x: False
+            do_scroll_y: True
+
+            GridLayout:
+                id: layout_cartes
+                cols: 1
+                size_hint_y: None
+                height: self.minimum_height
+                padding: 10
+
+        Button:
+            text: "Valider la sélection"
+            size_hint_y: None
+            height: 50
+            on_press:
+                root.manager.current = "resultat"
+
+
+# ----------- ÉCRAN DE RÉSULTATS ----------- #
+<ResultScreen>:
+    BoxLayout:
+        orientation: 'vertical'  # Layout vertical pour résultat + bouton
+        padding: 10
+        spacing: 10
+
+        ScrollView:
+            Label:
+                text: root.result_text           # Le texte est généré dynamiquement par Python
+                text_size: self.width, None      # Permet un retour à la ligne automatique
+                size_hint_y: None
+                height: self.texture_size[1]     # Ajuste la hauteur selon le contenu réel du label
+
+        Button:
+            text: "Recommencer"
+            size_hint_y: None
+            height: 50
+            on_press:
+                root.manager.get_screen("cartes").selected_cartes.clear()  # Réinitialise la sélection
+                root.manager.current = "extensions"  # Retour à l’écran des extensions

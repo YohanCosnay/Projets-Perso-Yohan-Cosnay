@@ -1,0 +1,127 @@
+Extension Puissance Génétique :
+Chenipan 005/226
+Chrysacier 006/226
+Papilusion 007/226
+Paras 014/226
+Parasect 015/226
+Scarabrute 026/226 
+Doudouvet 027/226 
+Farfaduvet 028/226 
+Cholorobule 029/226 
+Fragilady 030/226 
+Caninos 039/226
+Arcanin 040/226
+Arcanin EX 041/226
+Ponyta 042/226 
+Galopa 043/226 
+Aflamanoir 048/226 
+Grillepattes 051/226 
+Scolocendre 052/226 
+Carapuce 053/226
+Carabaffe 054/226
+Tortank 055/226
+Tortank EX 056/226
+Psykokwak 057/226 
+Akwakwak 058/226 
+Otaria 064/226
+Lamantine 065/226
+Hypotrempe 070/226
+Hypocéan 071/226
+Poissirène 072/226
+Poissoroy 073/226
+Magicarpe 077/226
+Léviator 078/226
+Amonita 081/226
+Amonistar 082/226
+Denticrisse 091/226 
+Frissonille 092/226 
+Beldeneige 093/226 
+Pikachu 094/226
+Raichu 095/226
+Pikachu EX 096/226
+Magnéti 097/226
+Magnéton 098/226
+Voltorbe 099/226
+Électrode 100/226
+Élektek 101/226
+Voltali 102/226
+Électhor 103/226
+Électhor EX 104/226
+Zébibron 105/226 
+Zéblitz 106/226 
+Galvaran 110/226 
+Iguolta 111/226 
+Wattapik 112/226 
+Mélofée 113/226
+Mélodelfe 114/226
+Ramoloss 118/226 
+Flagodoss 119/226 
+Soporifik 124/226
+Hypnomade 125/226
+Chovsourir 133/226 
+Rhinolove 134/226 
+Gringolem 135/226 
+Golemastoc 136/226 
+Sabelette 137/226  
+Sablaireau 138/226 
+Taupiqueur 139/226
+Triopikeur 140/226
+Racaillou 147/226
+Gravalanch 148/226
+Grolem 149/226
+Onix 150/226
+Kungfouine 160/226
+Shaofouine 161/226
+Poulpaf 162/226 
+Krakos 163/226 
+Abo 164/226 
+Arbok 165/226 
+Nidoran 166/226
+Nidorina 167/226
+Nidoqueen 168/226
+Nidoran 169/226
+Nidorino 170/226
+Nidoking 171/226
+Scalpion 179/226 
+Scalproie 180/226 
+Rattata 189/226 
+Rattatac 190/226 
+Rondoudou 193/226
+Grodoudou 194/226
+Grodoudou EX 195/226
+Canarticho 198/226 
+Doduo 199/226 
+Dodrio 200/226 
+Leveinard 202/226
+Évoli 208/226
+Ronflex 211/226
+Chinchidou 212/226 
+Pashmilla 213/226 
+Moumouton 214/226 
+Moumouflon 215/226 
+Fossile Nautile 216/226
+Ondine 220/226
+Pierre 224/226
+Major Bob 226/226
+Carapuce 232/226
+Léviator 233/226
+Électrode 235/226
+Taupiqueur 238/226
+Nidoqueen 240/226
+Nidoking 241/226
+Évoli 248/226
+Ronflex 250/226
+Arcanin EX 254/226
+Tortank EX 256/226
+Pikachu EX 259/226
+Électhor EX 260/226
+Grodoudou EX 265/226
+Ondine 267/226
+Pierre 271/226
+Major Bob 273/226
+Électhor EX 276/226
+Grodoudou EX 279/226
+Pikachu EX 281/226
+Dracaufeu EX 284/226 
+Pikachu EX 285/226 
+Mewtwo EX 286/226 

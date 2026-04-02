@@ -1,0 +1,127 @@
+Extension Puissance Génétique :
+Mystherbe 011/226
+Ortide 012/226
+Rafflesia 013/226	
+Chétiflor 018/226
+Boustiflor 019/226
+Empiflor 020/226
+Noeunoeuf 021/226
+Noadkoko 022/226
+Noadkoko EX 023/226	
+Saquedeneu 024/226
+Scarabrute 026/226 
+Doudouvet 027/226 
+Farfaduvet 028/226 
+Cholorobule 029/226 
+Fragilady 030/226 
+Cabriolaine 031/226
+Chevroum 032/226
+Salamèche 033/226
+Reptincel 034/226
+Dracaufeu 035/226
+Dracaufeu EX 036/226
+Goupix 037/226
+Feunard 038/226
+Ponyta 042/226 
+Galopa 043/226 
+Magmar 044/226
+Pyroli 045/226
+Sulfura 046/226
+Sulfura EX 047/226
+Aflamanoir 048/226 
+Grillepattes 051/226 
+Scolocendre 052/226 
+Psykokwak 057/226 
+Akwakwak 058/226 
+Ptitard 059/226
+Têtarte 060/226
+Tartard 061/226
+Stari 074/226
+Staross 075/226
+Staross EX 076/226
+Lokhlass 079/226
+Couaneton 085/226
+Lakmècygne 086/226
+Grenousse 087/226
+Croâporal 088/226
+Amphinobi 089/226
+Concombaffe 090/226
+Denticrisse 091/226 
+Frissonille 092/226 
+Beldeneige 093/226 
+Zébibron 105/226 
+Zéblitz 106/226 
+Galvaran 110/226 
+Iguolta 111/226 
+Wattapik 112/226 
+Abra 115/226
+Kadabra 116/226
+Alakazam 117/226
+Ramoloss 118/226 
+Flagodoss 119/226 
+Chovsourir 133/226 
+Rhinolove 134/226 
+Gringolem 135/226 
+Golemastoc 136/226 
+Sabelette 137/226  
+Sablaireau 138/226 
+Férosinge 141/226
+Colossinge 142/226
+Machoc 143/226
+Machopeur 144/226
+Mackogneur 145/226
+Mackogneur EX 146/226
+Tygnon 155/226
+Kabuto 158/226
+Kabutops 159/226
+Poulpaf 162/226 
+Krakos 163/226 
+Abo 164/226 
+Arbok 165/226 
+Mysdibule 178/226
+Scalpion 179/226 
+Scalproie 180/226 
+Meltan 181/226
+Melmetal 182/226
+Rattata 189/226 
+Rattatac 190/226 
+Piafabec 191/226
+Rapasdepic 192/226
+Miaouss 196/226
+Persian 197/226
+Canarticho 198/226 
+Doduo 199/226 
+Dodrio 200/226 
+Kangourex 203/226
+Tauros 204/226
+Évoli 206/226
+Chinchidou 212/226 
+Pashmilla 213/226 
+Moumouton 214/226 
+Moumouflon 215/226 
+Fossile Dôme 217/226
+Erika 219/226
+Auguste 221/226
+Morgane 225/226
+Ortide 228/226
+Scarabrute 229/226
+Salamèche 230/226
+Galopa 231/226
+Lokhlass 234/226
+Alakazam 236/226
+Ramoloss 237/226
+Miaouss 246/226
+Noadkoko EX 252/226
+Dracaufeu EX 253/226
+Sulfura EX 255/226
+Staross EX 257/226
+Mackogneur EX 263/226
+Erika 266/226
+Auguste 268/226
+Morgane 272/226
+Sulfura EX 274/226
+Mackogneur EX 278/226
+Dracaufeu EX 280/226
+Dracaufeu EX 284/226 
+Pikachu EX 285/226 
+Mewtwo EX 286/226 

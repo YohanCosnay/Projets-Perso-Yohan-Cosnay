@@ -1,0 +1,1143 @@
+Extension Puissance Génétique :
+Bulbizarre 001/226 Mewtwo
+Herbizarre 002/226 Mewtwo
+Florizarre 003/226 Mewtwo
+Florizarre EX 004/226 Mewtwo
+Chenipan 005/226 Pikachu
+Chrysacier 006/226 Pikachu
+Papilusion 007/226 Pikachu
+Aspicot 008/226 Mewtwo
+Coconfort 009/226 Mewtwo
+Dardargnan 010/226 Mewtwo
+Mystherbe 011/226 Dracaufeu
+Ortide 012/226 Dracaufeu
+Rafflesia 013/226 Dracaufeu
+Paras 014/226 Pikachu
+Parasect 015/226 Pikachu
+Mimitoss 016/226 Mewtwo
+Aéromite 017/226 Mewtwo
+Chétiflor 018/226 Dracaufeu
+Boustiflor 019/226 Dracaufeu
+Empiflor 020/226 Dracaufeu
+Noeunoeuf 021/226 Dracaufeu
+Noadkoko 022/226 Dracaufeu
+Noadkoko EX 023/226 Dracaufeu
+Saquedeneu 024/226 Dracaufeu
+Insécateur 025/226 Mewtwo
+Scarabrute 026/226 Mewtwo/Dracaufeu/Pikachu
+Doudouvet 027/226 Mewtwo/Dracaufeu/Pikachu
+Farfaduvet 028/226 Mewtwo/Dracaufeu/Pikachu
+Cholorobule 029/226 Mewtwo/Dracaufeu/Pikachu
+Fragilady 030/226 Mewtwo/Dracaufeu/Pikachu
+Cabriolaine 031/226 Dracaufeu
+Chevroum 032/226 Dracaufeu
+Salamèche 033/226 Dracaufeu
+Reptincel 034/226 Dracaufeu
+Dracaufeu 035/226 Dracaufeu
+Dracaufeu EX 036/226 Dracaufeu
+Goupix 037/226 Dracaufeu
+Feunard 038/226 Dracaufeu
+Caninos 039/226 Pikachu
+Arcanin 040/226 Pikachu
+Arcanin EX 041/226 Pikachu
+Ponyta 042/226 Mewtwo/Dracaufeu/Pikachu
+Galopa 043/226 Mewtwo/Dracaufeu/Pikachu
+Magmar 044/226 Dracaufeu
+Pyroli 045/226 Dracaufeu
+Sulfura 046/226 Dracaufeu
+Sulfura EX 047/226 Dracaufeu
+Aflamanoir 048/226 Mewtwo/Dracaufeu/Pikachu
+Tritox 049/226 Mewtwo
+Malamandre 050/226 Mewtwo
+Grillepattes 051/226 Mewtwo/Dracaufeu/Pikachu
+Scolocendre 052/226 Mewtwo/Dracaufeu/Pikachu
+Carapuce 053/226 Pikachu
+Carabaffe 054/226 Pikachu
+Tortank 055/226 Pikachu
+Tortank EX 056/226 Pikachu
+Psykokwak 057/226 Mewtwo/Dracaufeu/Pikachu
+Akwakwak 058/226 Mewtwo/Dracaufeu/Pikachu
+Ptitard 059/226 Dracaufeu
+Têtarte 060/226 Dracaufeu
+Tartard 061/226 Dracaufeu
+Tentacool 062/226 Mewtwo
+Tentacruel 063/226 Mewtwo
+Otaria 064/226 Pikachu
+Lamantine 065/226 Pikachu
+Kokiyas 066/226 Mewtwo
+Crustabri 067/226 Mewtwo
+Krabby 068/226 Mewtwo
+Krabboss 069/226 Mewtwo
+Hypotrempe 070/226 Pikachu
+Hypocéan 071/226 Pikachu
+Poissirène 072/226 Pikachu
+Poissoroy 073/226 Pikachu
+Stari 074/226 Dracaufeu
+Staross 075/226 Dracaufeu
+Staross EX 076/226 Dracaufeu
+Magicarpe 077/226 Pikachu
+Léviator 078/226 Pikachu
+Lokhlass 079/226 Dracaufeu
+Aquali 080/226 Mewtwo
+Amonita 081/226 Pikachu
+Amonistar 082/226 Pikachu
+Artikodin 083/226 Mewtwo
+Artikodin EX 084/226 Mewtwo
+Couaneton 085/226 Dracaufeu
+Lakmècygne 086/226 Dracaufeu
+Grenousse 087/226 Dracaufeu
+Croâporal 088/226 Dracaufeu
+Amphinobi 089/226 Dracaufeu
+Concombaffe 090/226 Dracaufeu
+Denticrisse 091/226 Mewtwo/Dracaufeu/Pikachu
+Frissonille 092/226 Mewtwo/Dracaufeu/Pikachu
+Beldeneige 093/226 Mewtwo/Dracaufeu/Pikachu
+Pikachu 094/226 Pikachu
+Raichu 095/226 Pikachu
+Pikachu EX 096/226 Pikachu
+Magnéti 097/226 Pikachu
+Magnéton 098/226 Pikachu
+Voltorbe 099/226 Pikachu
+Électrode 100/226 Pikachu
+Élektek 101/226 Pikachu
+Voltali 102/226 Pikachu
+Électhor 103/226 Pikachu
+Électhor EX 104/226 Pikachu
+Zébibron 105/226 Mewtwo/Dracaufeu/Pikachu
+Zéblitz 106/226 Mewtwo/Dracaufeu/Pikachu
+Anchwatt 107/226 Mewtwo
+Lampéroie 108/226 Mewtwo
+Ohmassacre 109/226 Mewtwo
+Galvaran 110/226 Mewtwo/Dracaufeu/Pikachu
+Iguolta 111/226 Mewtwo/Dracaufeu/Pikachu
+Wattapik 112/226 Mewtwo/Dracaufeu/Pikachu
+Mélofée 113/226 Pikachu
+Mélodelfe 114/226 Pikachu
+Abra 115/226 Dracaufeu
+Kadabra 116/226 Dracaufeu
+Alakazam 117/226 Dracaufeu
+Ramoloss 118/226 Mewtwo/Dracaufeu/Pikachu
+Flagodoss 119/226 Mewtwo/Dracaufeu/Pikachu
+Fantominus 120/226 Mewtwo
+Spectrum 121/226 Mewtwo
+Ectoplasma 122/226 Mewtwo
+Ectoplasma EX 123/226 Mewtwo
+Soporifik 124/226 Pikachu
+Hypnomade 125/226 Pikachu
+M. Mime 126/226 Mewtwo
+Lippoutou 127/226 Mewtwo
+Mewtwo 128/226 Mewtwo
+Mewtwo EX 129/226 Mewtwo
+Tarsal 130/226 Mewtwo
+Kirlia 131/226 Mewtwo
+Gardevoir 132/226 Mewtwo
+Chovsourir 133/226 Mewtwo/Dracaufeu/Pikachu
+Rhinolove 134/226 Mewtwo/Dracaufeu/Pikachu
+Gringolem 135/226 Mewtwo/Dracaufeu/Pikachu
+Golemastoc 136/226 Mewtwo/Dracaufeu/Pikachu
+Sabelette 137/226 Mewtwo/Dracaufeu/Pikachu 
+Sablaireau 138/226 Mewtwo/Dracaufeu/Pikachu
+Taupiqueur 139/226 Pikachu
+Triopikeur 140/226 Pikachu
+Férosinge 141/226 Dracaufeu
+Colossinge 142/226 Dracaufeu
+Machoc 143/226 Dracaufeu
+Machopeur 144/226 Dracaufeu
+Mackogneur 145/226 Dracaufeu
+Mackogneur EX 146/226 Dracaufeu
+Racaillou 147/226 Pikachu
+Gravalanch 148/226 Pikachu
+Grolem 149/226 Pikachu
+Onix 150/226 Pikachu
+Osselait 151/226 Mewtwo
+Ossatueur 152/226 Mewtwo
+Ossatueur EX 153/226 Mewtwo
+Kicklee 154/226 Mewtwo
+Tygnon 155/226 Dracaufeu
+Rhinocorne 156/226 Mewtwo
+Rhinoféros 157/226 Mewtwo
+Kabuto 158/226 Dracaufeu
+Kabutops 159/226 Dracaufeu
+Kungfouine 160/226 Pikachu
+Shaofouine 161/226 Pikachu
+Poulpaf 162/226 Mewtwo/Dracaufeu/Pikachu
+Krakos 163/226 Mewtwo/Dracaufeu/Pikachu
+Abo 164/226 Mewtwo/Dracaufeu/Pikachu
+Arbok 165/226 Mewtwo/Dracaufeu/Pikachu
+Nidoran 166/226 Pikachu
+Nidorina 167/226 Pikachu
+Nidoqueen 168/226 Pikachu
+Nidoran 169/226 Pikachu
+Nidorino 170/226 Pikachu
+Nidoking 171/226 Pikachu
+Nosferapti 172/226 Mewtwo
+Nosferalto 173/226 Mewtwo
+Tadmorv 174/226 Mewtwo
+Grotadmorv 175/226 Mewtwo
+Smogo 176/226 Mewtwo
+Smogogo 177/226 Mewtwo
+Mysdibule 178/226 Dracaufeu
+Scalpion 179/226 Mewtwo/Dracaufeu/Pikachu
+Scalproie 180/226 Mewtwo/Dracaufeu/Pikachu
+Meltan 181/226 Dracaufeu
+Melmetal 182/226 Dracaufeu
+Minidraco 183/226 Mewtwo
+Draco 184/226 Mewtwo
+Dracolosse 185/226 Mewtwo
+Roucool 186/226 Mewtwo
+Roucoups 187/226 Mewtwo
+Roucarnage 188/226 Mewtwo
+Rattata 189/226 Mewtwo/Dracaufeu/Pikachu
+Rattatac 190/226 Mewtwo/Dracaufeu/Pikachu
+Piafabec 191/226 Dracaufeu
+Rapasdepic 192/226 Dracaufeu
+Rondoudou 193/226 Pikachu
+Grodoudou 194/226 Pikachu
+Grodoudou EX 195/226 Pikachu
+Miaouss 196/226 Dracaufeu
+Persian 197/226 Dracaufeu
+Canarticho 198/226 Mewtwo/Dracaufeu/Pikachu
+Doduo 199/226 Mewtwo/Dracaufeu/Pikachu
+Dodrio 200/226 Mewtwo/Dracaufeu/Pikachu
+Excelangue 201/226 Mewtwo
+Leveinard 202/226 Pikachu
+Kangourex 203/226 Dracaufeu
+Tauros 204/226 Dracaufeu
+Métamorph 205/226 Mewtwo
+Évoli 206/226 Dracaufeu
+Évoli 207/226 Mewtwo
+Évoli 208/226 Pikachu
+Porygon 209/226 Mewtwo
+Ptéra 210/226 Mewtwo
+Ronflex 211/226 Pikachu
+Chinchidou 212/226 Mewtwo/Dracaufeu/Pikachu
+Pashmilla 213/226 Mewtwo/Dracaufeu/Pikachu
+Moumouton 214/226 Mewtwo/Dracaufeu/Pikachu
+Moumouflon 215/226 Mewtwo/Dracaufeu/Pikachu
+Fossile Nautile 216/226 Pikachu
+Fossile Dôme 217/226 Dracaufeu
+Vieil Ambre 218/226 Mewtwo
+Erika 219/226 Dracaufeu
+Ondine 220/226 Pikachu
+Auguste 221/226 Dracaufeu
+Koga 222/226 Mewtwo
+Giovanni 223/226 Mewtwo
+Pierre 224/226 Pikachu
+Morgane 225/226 Dracaufeu
+Major Bob 226/226 Pikachu
+Bulbizarre 227/226 Mewtwo
+Ortide 228/226 Dracaufeu
+Scarabrute 229/226 Dracaufeu
+Salamèche 230/226 Dracaufeu
+Galopa 231/226 Dracaufeu
+Carapuce 232/226 Pikachu
+Léviator 233/226 Pikachu
+Lokhlass 234/226 Dracaufeu
+Électrode 235/226 Pikachu
+Alakazam 236/226 Dracaufeu
+Ramoloss 237/226 Dracaufeu
+Taupiqueur 238/226 Pikachu
+Osselait 239/226 Mewtwo
+Nidoqueen 240/226 Pikachu
+Nidoking 241/226 Pikachu
+Nosferalto 242/226 Mewtwo
+Smogogo 243/226 Mewtwo
+Dracolosse 244/226 Mewtwo
+Roucarnage 245/226 Mewtwo
+Miaouss 246/226 Dracaufeu
+Métamorph 247/226 Mewtwo
+Évoli 248/226 Pikachu
+Porygon 249/226 Mewtwo
+Ronflex 250/226 Pikachu
+Florizarre EX 251/226 Mewtwo
+Noadkoko EX 252/226 Dracaufeu
+Dracaufeu EX 253/226 Dracaufeu
+Arcanin EX 254/226 Pikachu
+Sulfura EX 255/226 Dracaufeu
+Tortank EX 256/226 Pikachu
+Staross EX 257/226 Dracaufeu
+Artikodin EX 258/226 Mewtwo
+Pikachu EX 259/226 Pikachu
+Électhor EX 260/226 Pikachu
+Ectoplasma EX 261/226 Mewtwo
+Mewtwo EX 262/226 Mewtwo
+Mackogneur EX 263/226 Dracaufeu
+Ossatueur EX 264/226 Mewtwo
+Grodoudou EX 265/226 Pikachu
+Erika 266/226 Dracaufeu
+Ondine 267/226 Pikachu
+Auguste 268/226 Dracaufeu
+Koga 269/226 Mewtwo
+Giovanni 270/226 Mewtwo
+Pierre 271/226 Pikachu
+Morgane 272/226 Dracaufeu
+Major Bob 273/226 Pikachu
+Sulfura EX 274/226 Dracaufeu
+Artikodin EX 275/226 Mewtwo
+Électhor EX 276/226 Pikachu
+Ectoplasma EX 277/226 Mewtwo
+Mackogneur EX 278/226 Dracaufeu
+Grodoudou EX 279/226 Pikachu
+Dracaufeu EX 280/226 Dracaufeu
+Pikachu EX 281/226 Pikachu
+Mewtwo EX 282/226 Mewtwo
+Mew 283/226 Collection par thème : « Complétez le Pokédex de Kanto! »
+Dracaufeu EX 284/226 Mewtwo/Dracaufeu/Pikachu
+Pikachu EX 285/226 Mewtwo/Dracaufeu/Pikachu
+Mewtwo EX 286/226 Mewtwo/Dracaufeu/Pikachu
+
+
+Extension L'île Fabuleuse :
+Noeunoeuf 001/068 Mew
+Noadkoko 002/068 Mew
+Celebi EX 003/068 Mew
+Vipélierre 004/068 Mew
+Lianaja 005/068 Mew
+Majaspic 006/068 Mew
+Spododo 007/068 Mew
+Lampignon 008/068 Mew
+Sinistrail 009/068 Mew
+Ponyta 010/068 Mew
+Galopa 011/068 Mew
+Magmar 012/068 Mew
+Pyronille 013/068 Mew
+Pyrax 014/068 Mew
+Tritox 015/068 Mew
+Malamandre 016/068 Mew
+Magicarpe 017/068 Mew
+Léviator EX 018/068 Mew
+Aquali 019/068 Mew
+Écayon 020/068 Mew
+Luminéon 021/068 Mew
+Khélocrok 022/068 Mew
+Torgamord 023/068 Mew
+Nigosier 024/068 Mew
+Pikachu 025/068 Mew
+Raichu 026/068 Mew
+Élektek 027/068 Mew
+Statitik 028/068 Mew
+Mygavolt 029/068 Mew
+Dedenne 030/068 Mew
+Mew 031/068 Mew
+Mew EX 032/068 Mew
+Cryptéro 033/068 Mew
+Lewsor 034/068 Mew
+Neitram 035/068 Mew
+Flabébé 036/068 Mew
+Floette 037/068 Mew
+Florges 038/068 Mew
+Sucroquin 039/068 Mew
+Cupcanaille 040/068 Mew
+Férosinge 041/068 Mew
+Colossinge 042/068 Mew
+Racaillou 043/068 Mew
+Gravalanch 044/068 Mew
+Grolem 045/068 Mew
+Ptéra EX 046/068 Mew
+Marshadow 047/068 Mew
+Dolman 048/068 Mew
+Smogo 049/068 Mew
+Smogogo 050/068 Mew
+Chacripan 051/068 Mew
+Léopardus 052/068 Mew
+Venipatte 053/068 Mew
+Scobolide 054/068 Mew
+Brutapode 055/068 Mew
+Drakkarmin 056/068 Mew
+Roucool 057/068 Mew
+Roucoups 058/068 Mew
+Roucarnage EX 059/068 Mew
+Tauros 060/068 Mew
+Évoli 061/068 Mew
+Pijako 062/068 Mew
+Vieil Ambre 063/068 Mew
+Flûte Pokémon 064/068 Mew
+Dalle Fabuleuse 065/068 Mew
+Jeune Explorateur 066/068 Mew
+Blue 067/068 Mew
+Leaf 068/068 Mew
+Noadkoko 069/068 Mew
+Majaspic 070/068 Mew
+Tritox 071/068 Mew
+Aquali 072/068 Mew
+Dedenne 073/068 Mew
+Marshadow 074/068 Mew
+Celebi EX 075/068 Mew
+Léviator EX 076/068 Mew
+Mew EX 077/068 Mew
+Ptéra EX 078/068 Mew
+Roucarnage EX 079/068 Mew
+Jeune Explorateur 080/068 Mew
+Blue 081/068 Mew
+Leaf 082/068 Mew
+Mew EX 083/068 Mew
+Ptéra EX 084/068 Mew
+Celebi EX 085/068 Mew
+Mew EX 086/068 Mew
+
+
+Extension Choc Spatio-Temporel :
+Mysterbe 001/155 Palkia/Dialga
+Ortide 002/155 Palkia/Dialga
+Joliflor 003/155 Palkia/Dialga
+Saquedeneu 004/155 Dialga
+Bouldeneu 005/155 Dialga
+Yanma 006/155 Dialga
+Yanmega EX 007/155 Dialga
+Rosélia 008/155 Palkia/Dialga
+Roserade 009/155 Palkia/Dialga
+Tortipouss 010/155 Palkia
+Boskara 011/155 Palkia
+Torterra 012/155 Palkia
+Crikzik 013/155 Palkia
+Mélokrik 014/155 Palkia
+Cheniti 015/155 Palkia/Dialga
+Cheniselle 016/155 Palkia/Dialga
+Apitrini 017/155 Dialga
+Apireine 018/155 Dialga
+Vortente 019/155 Palkia
+Phyllali 020/155 Dialga
+Motisma Tonte 021/155 Palkia/Dialga
+Shaymin 022/155 Dialga
+Magmar 023/155 Palkia
+Maganon 024/155 Palkia
+Limagma 025/155 Palkia/Dialga
+Volcaropod 026/155 Palkia/Dialga
+Ouisticram 027/155 Palkia
+Chimpenfeu 028/155 Palkia
+Simiabraz EX 029/155 Palkia
+Motisma Chaleur 030/155 Palkia/Dialga
+Marcacrin 031/155 Dialga
+Cochignon 032/155 Dialga
+Mammochon 033/155 Dialga
+Regice 034/155 Palkia
+Tiplouf 035/155 Palkia
+Prinplouf 036/155 Palkia
+Pingoléon 037/155 Palkia
+Mustébouée 038/155 Palkia/Dialga
+Mustéflott 039/155 Palkia/Dialga
+Sancoki 040/155 Palkia
+Tritosor 041/155 Palkia
+Écayon 042/155 Palkia/Dialga
+Luminéon 043/155 Palkia/Dialga
+Blizzi 044/155 Palkia/Dialga
+Blizzaroi 045/155 Palkia/Dialga
+Givrali 046/155 Palkia
+Motisma Lavage 047/155 Palkia/Dialga
+Motisma Froid 048/155 Palkia/Dialga
+Palkia  EX 049/155 Palkia
+Manaphy 050/155 Palkia
+Magnéti 051/155 Palkia/Dialga
+Magnéton 052/155 Palkia/Dialga
+Magnézone 053/155 Palkia/Dialga
+Voltorbe 054/155 Palkia/Dialga
+Électrode 055/155 Palkia/Dialga
+Élektek 056/155 Dialga
+Élekable 057/155 Dialga
+Lixy 058/155 Dialga
+Luxio 059/155 Dialga
+Luxray 060/155 Dialga
+Pachirisu EX 061/155 Dialga
+Motisma 062/155 Palkia
+Togepi 063/155 Palkia/Dialga
+Togetic 064/155 Palkia/Dialga
+Togekiss 065/155 Palkia/Dialga
+Feuforêve 066/155 Palkia
+Magirêve EX 067/155 Palkia
+Tarsal 068/155 Dialga
+Kirlia 069/155 Dialga
+Skelénox 070/155 Dialga
+Téraclope 071/155 Dialga
+Noctunoir 072/155 Dialga
+Baudrive 073/155 Dialga
+Grodrive 074/155 Dialga
+Créhelf 075/155 Palkia/Dialga
+Créfollet 076/155 Palkia/Dialga
+Créfadet 077/155 Palkia/Dialga
+Giratina 078/155 Palkia
+Cresselia 079/155 Palkia
+Rhinocorne 080/155 Palkia
+Rhinoféros 081/155 Palkia
+Rhinastoc 082/155 Palkia
+Scorplane 083/155 Dialga
+Scorvol 084/155 Dialga
+Kapoera 085/155 Dialga
+Tarinor 086/155 Palkia/Dialga
+Regirock 087/155 Palkia/Dialga
+Kranidos 088/155 Dialga
+Charkos 089/155 Dialga
+Cheniselle 090/155 Dialga
+Riolu 091/155 Dialga
+Lucario 092/155 Dialga
+Hippopotas 093/155 Palkia
+Hippodocus 094/155 Palkia
+Gallame EX 095/155 Dialga
+Cornèbre 096/155 Dialga
+Corboss 097/155 Dialga
+Farfuret 098/155 Palkia
+Dimoret EX 099/155 Palkia
+Medhyèna 100/155 Palkia/Dialga
+Grahyèna 101/155 Palkia/Dialga
+Moufouette 102/155 Dialga
+Moufflair 103/155 Dialga
+Spiritomb 104/155 Palkia
+Rapion 105/155 Palkia/Dialga
+Drascore 106/155 Palkia/Dialga
+Cradopaud 107/155 Dialga
+Coatox 108/155 Dialga
+Darkrai 109/155 Dialga
+Drakrai EX 110/155 Dialga
+Airmure 111/155 Palkia/Dialga
+Registeel 112/155 Dialga
+Dinoclier 113/155 Palkia
+Bastiodon 114/155 Palkia
+Cheniselle 115/155 Palkia
+Archéomire 116/155 Dialga
+Archéodong 117/155 Dialga
+Tarinorme 118/155 Palkia/Dialga
+Dialga EX 119/155 Dialga
+Heatran 120/155 Dialga
+Griknot 121/155 Palkia
+Carmache 122/155 Palkia
+Carchacrok 123/155 Palkia
+Excelangue 124/155 Palkia
+Coudlange EX 125/155 Palkia
+Évoli 126/155 Palkia/Dialga
+Porygon 127/155 Palkia
+Porygon2 128/155 Palkia
+Porygon-Z 129/155 Palkia
+Capumain 130/155 Palkia/Dialga
+Capidextre 131/155 Palkia/Dialga
+Étourmi 132/155 Palkia
+Étourvol 133/155 Palkia
+Étouraptor 134/155 Palkia
+Keunotor 135/155 Dialga
+Castorno 136/155 Dialga
+Laporeille 137/155 Dialga
+Lockpin 138/155 Dialga
+Chaglam 139/155 Palkia
+Chaffreux 140/155 Palkia
+Pijako 141/155 Palkia
+Motisma Hélice 142/155 Palkia/Dialga
+Regigigas 143/155 Palkia/Dialga
+Fossile Crâne 144/155 Dialga
+Fossile Armure 145/155 Palkia
+Communication Pokémon 146/155 Dialga
+Cape Géante 147/155 Dialga
+Casque Brut 148/155 Palkia
+Baie Prine 149/155 Palkia
+Hélio 150/155 Palkia
+Sbire de la Team Galaxie 151/155 Dialga
+Cynthia 152/155 Palkia
+Tanguy 153/155 Dialga
+Aurore 154/155 Dialga
+Mars 155/155 Palkia
+Bouldeneu 156/155 Dialga
+Apitrini 157/155 Dialga
+Vortente 158/155 Palkia
+Shaymin 159/155 Dialga
+Mammochon 160/155 Dialga
+Tritosor 161/155 Palkia
+Manaphy 162/155 Palkia
+Lixy 163/155 Dialga
+Motisma 164/155 Palkia
+Baudrive 165/155 Dialga
+Créfollet 166/155 Dialga
+Giratina 167/155 Palkia
+Cresselia 168/155 Palkia
+Rhinastoc 169/155 Palkia
+Lucario 170/155 Dialga
+Hippopotas 171/155 Palkia
+Spiritomb 172/155 Palkia
+Cradopaud 173/155 Dialga
+Heatran 174/155 Dialga
+Carchacrok 175/155 Palkia
+Étouraptor 176/155 Palkia
+Keunotor 177/155 Dialga
+Chaglam 178/155 Palkia
+Regigigas 179/155 Dialga
+Yanmega  EX 180/155 Dialga
+Simiabraz  EX 181/155 Palkia
+Palkia  EX 182/155 Palkia
+Pachirisu  EX 183/155 Dialga
+Magirêve  EX 184/155 Palkia
+Gallame  EX 185/155 Dialga
+Dimoret  EX 186/155 Palkia
+Darkrai  EX 187/155 Dialga
+Dialga  EX 188/155 Dialga
+Coudlangue  EX 189/155 Palkia
+Hélio 190/155 Palkia
+Sbire de la Team Galaxie 191/155 Dialga
+Cynthia 192/155 Palkia
+Tanguy 193/155 Dialga
+Aurore 194/155 Dialga
+Mars 195/155 Palkia
+Yanmega  EX 196/155 Dialga
+Simiabraz  EX 197/155 Palkia
+Pachirisu  EX 198/155 Dialga
+Magirêve  EX 199/155 Palkia
+Gallame  EX 200/155 Dialga
+Dimoret  EX 201/155 Palkia
+Darkrai  EX 202/155 Dialga
+Coudlangue  EX 203/155 Palkia
+Palkia  EX 204/155 Palkia
+Dialga  EX 205/155 Dialga
+Palkia  EX 206/155 Palkia/Dialga
+Dialga  EX 207/155 Palkia/Dialga
+
+Extension Lumière Triomphale :
+Scarhino 001/075 Arceus
+Cheniti 002/075 Arceus
+Papilord 003/075 Arceus
+Apitrini 004/075 Arceus
+Apireine 005/075 Arceus
+Ceribou 006/075 Arceus
+Ceriflor 007/075 Arceus
+Ceriflor 008/075 Arceus
+Vortente 009/075 Arceus
+Phyllali EX 010/075 Arceus
+Malosse 011/075 Arceus
+Démolosse 012/075 Arceus
+Heatran 013/075 Arceus
+Marill 014/075 Arceus
+Azumarill 015/075 Arceus
+Barloche 016/075 Arceus
+Barbicha 017/075 Arceus
+Stalgamin 018/075 Arceus
+Momartik 019/075 Arceus
+Blizzi 020/075 Arceus
+Blizzaroi 021/075 Arceus
+Givrali EX 022/075 Arceus
+Palkia Forme Originelle 023/075 Arceus
+Phione 024/075 Arceus
+Pikachu 025/075 Arceus
+Raichu 026/075 Arceus
+Dynavolt 027/075 Arceus
+Élecsprint 028/075 Arceus
+Mélofée 029/075 Arceus
+Mélodelfe 030/075 Arceus
+Fantominus 031/075 Arceus
+Spectrum 032/075 Arceus
+Ectoplasma 033/075 Arceus
+Zarbi 034/075 Arceus
+Motisma 035/075 Arceus
+Simularbre 036/075 Arceus
+Phanpy 037/075 Arceus
+Donphan 038/075 Arceus
+Embrylex 039/075 Arceus
+Ymphect 040/075 Arceus
+Tyranocif 041/075 Arceus
+Tarinor 042/075 Arceus
+Méditikka 043/075 Arceus
+Charmina 044/075 Arceus
+Griknot 045/075 Arceus
+Carmache 046/075 Arceus
+Carchacrok EX 047/075 Arceus
+Nosferapti 048/075 Arceus
+Nosferalto 049/075 Arceus
+Nostenfer 050/075 Arceus
+Cradopaud 051/075 Arceus
+Coatox 052/075 Arceus
+Magnéti 053/075 Arceus
+Magnéton 054/075 Arceus
+Magnézone 055/075 Arceus
+Mysdibule 056/075 Arceus
+Tarinorme EX 057/075 Arceus
+Archéomire 058/075 Arceus
+Archéodong 059/075 Arceus
+Dialga Forme Originelle 060/075 Arceus
+Giratina 061/075 Arceus
+Évoli 062/075 Arceus
+Ronflex 063/075 Arceus
+Hoothoot 064/075 Arceus
+Noarfang 065/075 Arceus
+Étourmi 066/075 Arceus
+Étourvol 067/075 Arceus
+Étouraptor 068/075 Arceus
+Shaymin 069/075 Arceus
+Arceus 070/075 Arceus
+Arceus EX 071/075 Arceus
+Nacchara 072/075 Arceus
+Doyenne de Célestia 073/075 Arceus
+René 074/075 Arceus
+Adamantin 075/075 Arceus
+Démolosse 076/075 Arceus
+Marill 077/075 Arceus
+Zarbi 078/075 Arceus
+Simularbre 079/075 Arceus
+Magnéti 080/075 Arceus
+Shaymin 081/075 Arceus
+Phyllali EX 082/075 Arceus
+Givrali EX 083/075 Arceus
+Carchacrok EX 084/075 Arceus
+Tarinorme EX 085/075 Arceus
+Arceus EX 086/075 Arceus
+Nacchara 087/075 Arceus
+Doyenne de Célestia 088/075 Arceus
+René 089/075 Arceus
+Adamantin 090/075 Arceus
+Phyllali EX 091/075 Arceus
+Givrali EX 092/075 Arceus
+Carchacrok EX 093/075 Arceus
+Tarinorme EX 094/075 Arceus
+Arceus EX 095/075 Arceus
+Arceus EX 096/075 Arceus
+
+Extension Réjouissances Rayonnantes :
+Aspicot 001/072 Shiny
+Coconfort 002/072 Shiny
+Dardargnan EX 003/072 Shiny
+Scarabrute 004/072 Shiny
+Poussacha 005/072 Shiny
+Matourgeon 006/072 Shiny
+Miascarade 007/072 Shiny
+Salamèche 008/072 Shiny
+Reptincel 009/072 Shiny
+Dracaufeu EX 010/072 Shiny
+Magmar 011/072 Shiny
+Maganon 012/072 Shiny
+Tauros de Paldea 013/072 Shiny
+Tentacool 014/072 Shiny
+Tentacruel 015/072 Shiny
+Mustébouée 016/072 Shiny
+Mustéflott 017/072 Shiny
+Taupikeau 018/072 Shiny
+Triopikeau EX 019/072 Shiny
+Oyacata 020/072 Shiny
+Nigrigon 021/072 Shiny
+Pikachu EX 022/072 Shiny
+Voltorbe 023/072 Shiny
+Électrode 024/072 Shiny
+Pachirisu 025/072 Shiny
+Pohm 026/072 Shiny
+Pohmotte 027/072 Shiny
+Pohmarmotte 028/072 Shiny
+Abra 029/072 Shiny
+Kadabra 030/072 Shiny
+Alakazam 031/072 Shiny
+M. Mime 032/072 Shiny
+Baudrive 033/072 Shiny
+Grodrive 034/072 Shiny
+Giratina EX 035/072 Shiny
+Mordudor 036/072 Shiny
+Machoc 037/072 Shiny
+Machopeur 038/072 Shiny
+Mackogneur 039/072 Shiny
+Kicklee 040/072 Shiny
+Tygnon 041/072 Shiny
+Riolu 042/072 Shiny
+Lucario EX 043/072 Shiny
+Flamenroule 044/072 Shiny
+Abo 045/072 Shiny
+Arbok 046/072 Shiny
+Axoloto de Paldea 047/072 Shiny
+Terraiste de Paldea EX 048/072 Shiny
+Spiritomb 049/072 Shiny
+Gribouraigne 050/072 Shiny
+Tag-tag 051/072 Shiny
+Forgerette 052/072 Shiny
+Forgella 053/072 Shiny
+Forgelina EX 054/072 Shiny
+Vrombi 055/072 Shiny
+Vrombotor 056/072 Shiny
+Gromago 057/072 Shiny
+Rattata 058/072 Shiny
+Rattatac 059/072 Shiny
+Rondoudou 060/072 Shiny
+Grodoudou 061/072 Shiny
+Excelangue 062/072 Shiny
+Coudlangue 063/072 Shiny
+Keunotor 064/072 Shiny
+Castorno EX 065/072 Shiny
+Laporeille 066/072 Shiny
+Lockpin 067/072 Shiny
+Motorizard 068/072 Shiny
+Mashynn 069/072 Shiny
+Dame du Centre Pokémon 070/072 Shiny
+Red 071/072 Shiny
+Sbire de la Team Rocket 072/072 Shiny
+Miascarade 073/072 Shiny
+Mustébouée 074/072 Shiny
+Nigrigon 075/072 Shiny
+Tag-tag 076/072 Shiny
+Gromago 077/072 Shiny
+Grodoudou 078/072 Shiny
+Dardargnan EX 079/072 Shiny
+Dracaufeu EX 080/072 Shiny
+Triopikeau EX 081/072 Shiny
+Pikachu EX 082/072 Shiny
+Giratina EX 083/072 Shiny
+Lucario EX 084/072 Shiny
+Terraiste de Paldea EX 085/072 Shiny
+Forgelina EX 086/072 Shiny
+Castorno EX 087/072 Shiny
+Mashynn 088/072 Shiny
+Dame du Centre Pokémon 089/072 Shiny
+Red 090/072 Shiny
+Sbire de la Team GO Rocket 091/072 Shiny
+Pikachu EX 092/072 Shiny
+Terraiste de Paldea EX 093/072 Shiny
+Forgelina EX 094/072 Shiny
+Castorno EX 095/072 Shiny
+Giratina EX 096/072 Shiny
+Aspicot 097/072 Shiny
+Coconfort 098/072 Shiny
+Salamèche 099/072 Shiny
+Reptincel 100/072 Shiny
+Taupikeau 101/072 Shiny
+Oyacata 102/072 Shiny
+Pachirisu 103/072 Shiny
+Riolu 104/072 Shiny
+Vrombi 105/072 Shiny
+Vrombotor 106/072 Shiny
+Dardargnan EX 107/072 Shiny
+Dracaufeu EX 108/072 Shiny
+Triopikeau EX 109/072 Shiny
+Lucario EX 110/072 Shiny
+Poké Ball 111/072 Shiny
+
+Extension Gardiens Astraux :
+Noeunoeuf 001/155 Lunala
+Noadkoko d’Alola 002/155 Lunala
+Arakdo 003/155 Solgaleo/Lunala
+Maskadra 004/155 Solgaleo/Lunala
+Maracachi 005/155 Lunala
+Carabing 006/155 Solgaleo/Lunala
+Brocélôme 007/155 Solgaleo
+Desséliande 008/155 Solgaleo
+Brindibou 009/155 Solgaleo
+Brindibou 010/155 Lunala
+Efflèche 011/155 Lunala
+Archéduc EX 012/155 Lunala
+Larvibule 013/155 Lunala
+Mimantis 014/155 Solgaleo/Lunala
+Floramantis 015/155 Solgaleo/Lunala
+Spododo 016/155 Lunala
+Lampignon 017/155 Lunala
+Croquine 018/155 Solgaleo
+Candine 019/155 Solgaleo
+Sucreine 020/155 Solgaleo
+Sovkipou 021/155 Solgaleo
+Sarmuraï 022/155 Solgaleo
+Sinistrail EX 023/155 Solgaleo
+Tokotoro 024/155 Solgaleo
+Caninos 025/155 Solgaleo/Lunala
+Arcanin 026/155 Solgaleo/Lunala
+Ossatueur d’Alola 027/155 Lunala
+Braisillon 028/155 Solgaleo
+Flambusard 029/155 Solgaleo
+Flamiaou 030/155 Solgaleo
+Flamiaou 031/155 Lunala
+Matoufeu 032/155 Solgaleo
+Félinferno EX 033/155 Solgaleo
+Plumeline 034/155 Lunala
+Tritox 035/155 Solgaleo/Lunala
+Malamandre 036/155 Solgaleo/Lunala
+Boumata 037/155 Lunala
+Sabelette d’Alola 038/155 Solgaleo/Lunala
+Sablaireau d’Alola 039/155 Solgaleo/Lunala
+Goupix d’Alola 040/155 Lunala
+Feunard d’Alola 041/155 Lunala
+Kokiyas 042/155 Solgaleo
+Crustabri 043/155 Solgaleo
+Lokhlass 044/155 Solgaleo/Lunala
+Otaquin 045/155 Lunala
+Otaquin 046/155 Solgaleo
+Otarlette 047/155 Lunala
+Orataria 048/155 Lunala
+Crabominable EX 049/155 Solgaleo
+Froussardine 050/155 Lunala
+Froussardine EX 051/155 Lunala
+Araqua 052/155 Solgaleo
+Tarenbulle 051/155 Solgaleo
+Concombaffe 051/155 Lunala
+Denticrisse 051/155 Solgaleo/Lunala
+Tokopisco 051/155 Lunala
+Pikachu 057/155 Solgaleo
+Raichu d’Alola EX 058/155 Solgaleo
+Racaillou d’Alola 059/155 Solgaleo
+Gravalanch d’Alola 060/155 Solgaleo
+Grolem d’Alola 061/155 Solgaleo
+Galvaran 062/155 Solgaleo/Lunala
+Iguolta 063/155 Solgaleo/Lunala
+Chrysapile 064/155 Lunala
+Lucanon 065/155 Lunala
+Plumeline 066/155 Solgaleo
+Togedemaru 067/155 Lunala
+Tokorico 068/155 Solgaleo
+M. Mime 069/155 Solgaleo
+Ténéfix 070/155 Solgaleo/Lunala
+Spoink 071/155 Solgaleo/Lunala
+Groret 072/155 Solgaleo/Lunala
+Séléroc 073/155 Lunala
+Polichombr 074/155 Solgaleo/Lunala
+Branette 075/155 Solgaleo/Lunala
+Plumeline 076/155 Solgaleo
+Plumeline 077/155 Lunala
+Bombydou 078/155 Solgaleo
+Rubombelle 079/155 Solgaleo
+Guérilande 080/155 Solgaleo
+Bacabouh 081/155 Solgaleo
+Trépassable 082/155 Solgaleo
+Mimiqui 083/155 Lunala
+Tokopiyon 084/155 Lunala
+Cosmog 085/155 Solgaleo/Lunala
+Cosmovum 086/155 Solgaleo/Lunala
+Lunala EX 087/155 Lunala
+Necrozma 088/155 Lunala
+Osselait 089/155 Lunala
+Makuhita 090/155 Solgaleo/Lunala
+Hariyama 091/155 Solgaleo/Lunala
+Solaroc 092/155 Solgaleo
+Rototaupe 093/155 Solgaleo/Lunala
+Charpenti 094/155 Lunala
+Ouvrifier 095/155 Lunala
+Bétochef 096/155 Lunala
+Crabagarre 097/155 Solgaleo
+Rocabot 098/155 Lunala
+Rocabot 099/155 Solgaleo
+Lougaroc 100/155 Solgaleo
+Lougaroc 101/155 Lunala
+Tiboudet 102/155 Solgaleo
+Bourrinos 103/155 Solgaleo
+Quartermac EX 104/155 Lunala
+Météno 105/155 Lunala
+Rattata d’Alola 106/155 Lunala
+Rattatac d’Alola 107/155 Lunala
+Miaouss d’Alola 108/155 Solgaleo
+Persian d’Alola 109/155 Solgaleo
+Tadmorv d’Alola 110/155 Lunala
+Grotadmorv d’Alola EX 111/155 Lunala
+Absol 112/ Lunala
+Miamiasme 113/155 Solgaleo/Lunala
+Miasmax 114/155 Solgaleo/Lunala
+Vorastérie 115/155 Lunala
+Prédastérie 116/155 Lunala
+Taupiqueur d’Alola 117/155 Solgaleo/Lunala
+Triopikeur d’Alola 118/155 Solgaleo/Lunala
+Minotaupe 119/155 Solgaleo/Lunala
+Lançargot 120/155 Solgaleo/Lunala
+Trousselin 121/155 Solgaleo
+Solgaleo EX 122/155 Solgaleo
+Magearma 123/155 Solgaleo
+Draïeul 124/155 Solgaleo
+Bébécaille 125/155 Lunala
+Écaïd 126/155 Lunala
+Ékaïser 127/155 Lunala
+Tauros 128/155 Solgaleo/Lunala
+Skitty 129/155 Solgaleo/Lunala
+Delcatty 130/155 Solgaleo/Lunala
+Passerouge 131/155 Solgaleo
+Brutalibré 132/155 Solgaleo
+Picassaut 133/155 Solgaleo/Lunala
+Piclairon 134/155 Solgaleo/Lunala
+Bazoucan 135/155 Solgaleo/Lunala
+Manglouton 136/155 Solgaleo
+Argouste 137/155 Solgaleo
+Nounourson 138/155 Lunala
+Chelours 139/155 Lunala
+Gouroutan 140/155 Lunala
+Dodoala 141/155 Solgaleo
+Malasada Maxi 142/155 Solgaleo/Lunala
+Filet de Pêche 143/155 Lunala
+Super Bonbon 144/155 Solgaleo/Lunala
+Motisma-Dex 145/155 Solgaleo
+Pic Venin 146/155 Lunala
+Cape Sylvestre 147/155 Solgaleo
+Margie 148/155 Lunala
+Althéo 149/155 Lunala
+Kiawe 150/155 Lunala
+Guzma 151/155 Lunala
+Néphie 152/155 Solgaleo
+Chrys 153/155 Solgaleo
+Barbara 154/155 Solgaleo
+Lilie 155/155 Solgaleo
+Noadkoko d’Alola 156/155 Lunala
+Spododo 157/155 Lunala
+Sucreine 158/155 Solgaleo
+Tokotoro 159/155 Solgaleo
+Ossatueur d’Alola 160/155 Lunala
+Boumata 161/155 Lunala
+Goupix d’Alola 162/155 Lunala
+Concombaffe 163/155 Lunala
+Tokopisco 164/155 Lunala
+Plumeline 165/155 Solgaleo
+Tokorico 166/155 Solgaleo
+Bombydou 167/155 Solgaleo
+Guérilande 168/155 Solgaleo
+Bacabouh 169/155 Solgaleo
+Tokopiyon 170/155 Lunala
+Cosmog 171/155 Lunala
+Rocabot 172/155 Solgaleo
+Bourrinos 173/155 Solgaleo
+Météno 174/155 Lunala
+Magearna 175/155 Solgaleo
+Draïeul 176/155 Solgaleo
+Picassaut 177/155 Lunala
+Chelours 178/155 Lunala
+Dodoala 179/155 Solgaleo
+Archéduc EX 180/155 Lunala
+Sinistrail EX 181/155 Solgaleo
+Félinferno EX 182/155 Solgaleo
+Crabominable EX 183/155 Solgaleo
+Froussardine EX 184/155 Lunala
+Raichu d’Alola EX 185/155 Solgaleo
+Lunala EX 186/155 Lunala
+Quartermac EX 187/155 Lunala
+Grotadmorv d’Alola EX 188/155 Lunala
+Solgaleo EX 189/155 Solgaleo
+Margie 190/155 Lunala
+Athéo 191/155 Lunala
+Kiawe 192/155 Lunala
+Guzma 193/155 Lunala
+Néphie 194/155 Solgaleo
+Chrys 195/155 Solgaleo
+Barbara 196/155 Solgaleo
+Lillie 197/155 Solgaleo
+Archéduc EX 198/155 Lunala
+Sinistrail EX 199/155 Lunala
+Félinferno EX 200/155 Solgaleo
+Crabominable EX 201/155 Solgaleo
+Froussardine EX 202/155 Lunala
+Raichu d’Alola EX 203/155 Solgaleo
+Lunala EX 204/155 Lunala
+Quartermac EX 205/155 Lunala
+Grotadmorv d’Alola EX 206/155 Lunala
+Solgaleo EX 207/155 Solgaleo
+Guzma 208/155 Lunala
+Lillie 209/155 Solgaleo
+Bulbizarre 210/155 Solgaleo
+Herbizarre 211/155 Solgaleo
+Florizarre 212/155 Solgaleo
+Noeunoeuf 213/155 Lunala
+Noadkoko 214/155 Lunala
+Carapuce 215/155 Lunala
+Carabaffe 216/155 Lunala
+Tortank 217/155 Lunala
+Stari 218/155 Solgaleo
+Staross 219/155 Solgaleo
+Fantominus 220/155 Lunala
+Spectrum 221/155 Lunala
+Ectoplasma 222/155 Lunala
+Machoc 223/155 Solgaleo
+Machopeur 224/155 Solgaleo
+Mackogneur 225/155 Solgaleo
+Osselait 226/155 Lunala
+Osssatueur 227/155 Lunala
+Rondoudou 228/155 Solgaleo
+Grodoudou 229/155 Solgaleo
+Florizarre EX 230/155 Solgaleo
+Noadkoko EX 231/155 Lunala
+Tortank EX 232/155 Lunala
+Staross EX 233/155 Solgaleo
+Ectoplasma EX 234/155 Lunala
+Mackogneur EX 235/155 Solgaleo
+Osssatueur EX 236/155 Lunala
+Grodoudou EX 237/155 Solgaleo
+Lunala EX 238/155 Solgaleo/Lunala
+Solgaleo EX 239/155 Solgaleo/Lunala
+
+Extension Crise Interdimensionnelle :
+Chlorobule 001/069
+Fragilady 002/069
+Brindibou 003/069
+Efflèche 004/069
+Archéduc 005/069
+Mouscoto EX 006/069
+Cancrelove 007/069
+Katagami 008/069
+Pierroteknik 009/069
+Démanta 010/069
+Carvanha 011/069
+Sharpedo 012/069
+Lixy 013/069
+Luxio 014/069
+Luxray 015/069
+Zébibron 016/069
+Zéblitz 017/069
+Emolga 018/069
+Tokorico EX 019/069
+Câblifère 020/069
+Zeraora 021/069
+Mélofée 022/069
+Mélodelfe 023/069
+Brocélôme 024/069
+Desséliande 025/069
+Spododo 026/069
+Lampignon 027/069
+Méditikka 028/069
+Charmina 029/069
+Balbuto 030/069
+Kaorine 031/069
+Rocabot 032/069
+Lougaroc EX 033/069
+Quartermac 034/069
+Bacabouh 035/069
+Trépassable 036/069
+Miaouss d’Alola 037/069
+Persian d’Alola 038/069
+Mascaïman 039/069
+Escroco 040/069
+Crocorible 041/069
+Zéroïd 042/069
+Engloutyran EX 043/069
+Vémini 044/069
+Mandrillon 045/069
+Taupiqueur d’Alola 046/069
+Triopikeur d’Alola EX 047/069
+Galekid 048/069
+Galegon 049/069
+Galeking 050/069
+Grindur 051/069
+Noacier 052/069
+Ama-Ama 053/069
+Ponchiot 054/069	
+Ponchien 055/069
+Mastouffe 056/069
+Nounourson 057/069
+Chelours 058/069
+Gouroutan 059/069
+Type:0 060/069
+Silvallié 061/069
+Bamboiselle 062/069
+Barrière Chimère 063/069
+Repousse 064/069
+Câble Electrique 065/069
+Chimère 066/069
+Gladio 067/069
+Beladonis 068/069
+Esa-Mina 069/069
+Brindibou 070/069
+Cancrelove 071/069
+Pierroteknik 072/069
+Miaouss d’Alola 073/069
+Silvallié 074/069
+Bamboiselle 075/069
+Mouscoto EX 076/069
+Tokotoro EX 077/069
+Lougaroc EX 078/069
+Engloutyran EX 079/069
+Triopikeur d’Alola EX 080/069
+Gladio 081/069
+Beladonis 082/069
+Elsa-Mina 083/069
+Tokorico EX 084/069
+Lougaroc EX 085/069
+Engloutyran EX 086/069
+Triopikeur d’Alola EX 087/069
+Mouscoto EX 088/069
+Caninos 089/069
+Arcanin 090/069
+Grenousse 091/069
+Croâporal 092/069
+Amphinobi 093/069
+Lippoutou 094/069 	
+Roucool 095/069	
+Roucoups 096/069
+Roucarnage 097/069
+Ptéra 098/069
+Celebi EX 099/069
+Arcanin EX 100/069
+Ptéra EX 101/069
+Roucarnage EX 102/069
+Zéroïd 103/069

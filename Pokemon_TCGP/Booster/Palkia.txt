@@ -1,0 +1,127 @@
+Extension Choc Spatio-Temporel :
+Mysterbe 001/155
+Ortide 002/155
+Joliflor 003/155
+Rosélia 008/155
+Roserade 009/155
+Tortipouss 010/155
+Boskara 011/155
+Torterra 012/155
+Crikzik 013/155
+Mélokrik 014/155
+Cheniti 015/155
+Cheniselle 016/155
+Vortente 019/155
+Motisma Tonte 021/155
+Magmar 023/155
+Maganon 024/155
+Limagma 025/155
+Volcaropod 026/155
+Ouisticram 027/155
+Chimpenfeu 028/155
+Simiabraz EX 029/155
+Motisma Chaleur 030/155
+Regice 034/155
+Tiplouf 035/155
+Prinplouf 036/155
+Pingoléon 037/155
+Mustébouée 038/155
+Mustéflott 039/155
+Sancoki 040/155
+Tritosor 041/155
+Écayon 042/155
+Luminéon 043/155
+Blizzi 044/155
+Blizzaroi 045/155
+Givrali 046/155
+Motisma Lavage 047/155
+Motisma Froid 048/155
+Palkia  EX 049/155
+Manaphy 050/155
+Magnéti 051/155
+Magnéton 052/155
+Magnézone 053/155
+Voltorbe 054/155
+Électrode 055/155
+Motisma 062/155
+Togepi 063/155
+Togetic 064/155
+Togekiss 065/155
+Feuforêve 066/155
+Magirêve EX 067/155
+Créhelf 075/155
+Créfollet 076/155
+Créfadet 077/155
+Giratina 078/155
+Cresselia 079/155
+Rhinocorne 080/155
+Rhinoféros 081/155
+Rhinastoc 082/155
+Tarinor 086/155
+Regirock 087/155
+Hippopotas 093/155
+Hippodocus 094/155
+Farfuret 098/155
+Dimoret EX 099/155
+Medhyèna 100/155
+Grahyèna 101/155
+Spiritomb 104/155
+Rapion 105/155
+Drascore 106/155
+Airmure 111/155
+Dinoclier 113/155
+Bastiodon 114/155
+Cheniselle 115/155
+Tarinorme 118/155
+Griknot 121/155
+Carmache 122/155
+Carchacrok 123/155
+Excelangue 124/155
+Coudlange EX 125/155
+Évoli 126/155
+Porygon 127/155
+Porygon2 128/155
+Porygon-Z 129/155
+Capumain 130/155
+Capidextre 131/155
+Étourmi 132/155
+Étourvol 133/155
+Étouraptor 134/155
+Chaglam 139/155
+Chaffreux 140/155
+Pijako 141/155
+Motisma Hélice 142/155
+Regigigas 143/155
+Fossile Armure 145/155
+Casque Brut 148/155
+Baie Prine 149/155
+Hélio 150/155
+Cynthia 152/155
+Mars 155/155
+Vortente 158/155
+Tritosor 161/155
+Manaphy 162/155
+Motisma 164/155
+Giratina 167/155
+Cresselia 168/155
+Rhinastoc 169/155
+Hippopotas 171/155
+Spiritomb 172/155
+Carchacrok 175/155
+Étouraptor 176/155
+Chaglam 178/155
+Simiabraz  EX 181/155
+Palkia  EX 182/155
+Magirêve  EX 184/155
+Dimoret  EX 186/155
+Coudlangue  EX 189/155
+Hélio 190/155
+Cynthia 192/155
+Mars 195/155
+Simiabraz  EX 197/155
+Magirêve  EX 199/155
+Dimoret  EX 201/155
+Coudlangue  EX 203/155
+Palkia  EX 204/155
+Palkia  EX 206/155
+Dialga  EX 207/155
